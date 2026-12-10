@@ -25,7 +25,7 @@
 </section><div class="bar"><div class="fill" id="fill"></div></div></main>
 <footer><div class="next" id="next-up"></div><div class="controls"><button class="btn" id="prev">← Back</button><button class="btn" id="next">Next →</button></div></footer>
 <script>
-const cards=[...document.querySelectorAll('.card')],count=document.getElementById('count'),fill=document.getElementById('fill'),timer=document.getElementById('timer'),deck=document.getElementById('deck'),nextUp=document.getElementById('next-up'),targets=[30,45,60,75,90,75,75,105,45,120,90,120,90,180,60,60,180];
+const cards=[...document.querySelectorAll('.card')],count=document.getElementById('count'),fill=document.getElementById('fill'),timer=document.getElementById('timer'),deck=document.getElementById('deck'),nextUp=document.getElementById('next-up'),targets=[30,45,60,75,90,75,75,105,45,120,90,120,90,420,60,60,180];
 let i=0,startX=0,started=Date.now();
 const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
 const short=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
